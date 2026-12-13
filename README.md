@@ -2,7 +2,7 @@
 
 Projeto front-end desenvolvido com o objetivo de criar uma página interativa de seleção de personagens do anime **One Piece**, utilizando HTML, CSS e JavaScript.
 
-O desenvolvimento acompanha o projeto apresentado pelo canal [Dev em Dobro](https://www.youtube.com/watch?v=IcjhB0emU04), no intensivo *Do Zero ao Código: Construindo um projeto de programação completo*.
+O desenvolvimento acompanha o projeto apresentado pelo canal [Dev em Dobro](https://www.youtube.com/@DevemDobro), no intensivo *Do Zero ao Código: Construindo um projeto de programação completo*.
 
 ## 🎯 Objetivo
 
